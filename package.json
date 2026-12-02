@@ -1,7 +1,7 @@
 {
   "name": "@flegartech/drivewise",
   "version": "1.0.0",
-  "description": "Enterprise-grade real-time driving telematics, risk scoring, and eco-efficiency analytics engine.",
+  "description": "TypeScript driving telemetry, geographic distance validation, trip summaries, and scoring components.",
   "type": "module",
   "scripts": {
     "dev": "vite",
