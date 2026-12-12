@@ -14,7 +14,7 @@ export type GeoCoordinates = z.infer<typeof GeoCoordinatesSchema>;
  * Telemetry point representing a real-time vehicle metric snapshot
  */
 export const TelemetrySampleSchema = z.object({
-  id: z.string().uuid(),
+  id: z.guid(),
   timestamp: z.number().int().positive(),
   speedKmh: z.number().min(0).max(350),
   speedLimitKmh: z.number().min(0).max(350),
@@ -36,7 +36,7 @@ export type InfractionSeverity = z.infer<typeof InfractionSeveritySchema>;
  * Driving event / infraction schema
  */
 export const DrivingEventSchema = z.object({
-  id: z.string().uuid(),
+  id: z.guid(),
   type: z.enum([
     "HARSH_ACCELERATION",
     "HARSH_BRAKING",
@@ -71,7 +71,7 @@ export type TripScoreBreakdown = z.infer<typeof TripScoreBreakdownSchema>;
  * Aggregated trip entity schema
  */
 export const TripSummarySchema = z.object({
-  tripId: z.string().uuid(),
+  tripId: z.guid(),
   driverId: z.string(),
   vehicleId: z.string(),
   startTime: z.number().int().positive(),
